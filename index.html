@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ansh Uke | Data Analyst & Web Developer</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="logo">AU.</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="resume.pdf" class="nav-cta" download>Resume</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">Available for opportunities</div>
+    <h1>
+      Hello, I'm
+      <span class="name" id="heroName">Ansh Uke</span>
+    </h1>
+    <p class="hero-role">Data Analyst &nbsp;·&nbsp; Web Developer &nbsp;·&nbsp; Insight Builder</p>
+    <p class="hero-desc">
+      I transform raw data into powerful insights and build modern web applications
+      that make those insights accessible, beautiful, and actionable.
+    </p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="anshuke.pdf" class="btn-secondary" download>Download Resume</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">3+</div>
+        <div class="stat-label">Live Projects</div>
+      </div>
+      <div>
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Technologies</div>
+      </div>
+      <div>
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Passion</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="about-inner">
+    <div class="section-label reveal">About</div>
+    <h2 class="section-title reveal">Crafting data stories<br>& digital experiences</h2>
+    <div class="about-grid">
+      <div class="about-image-wrap reveal">
+        <img src="images/myimage.jpeg" alt="Ansh Uke" onerror="this.style.background='linear-gradient(135deg,#0d1321,#111827)';this.style.minHeight='420px';this.removeAttribute('src')">
+      </div>
+      <div class="about-text reveal reveal-delay-2">
+        <p>I am a passionate <b>Data Analyst and Web Developer</b> who enjoys transforming complex data into meaningful insights that drive real decisions.</p>
+        <p>I specialize in tools like <b>Python, SQL, Power BI and Excel</b> for analysis and use technologies like <b>JavaScript, React and Node.js</b> to build modern web applications that bring data to life.</p>
+        <p>My goal is to sit at the intersection of data analytics and web development — building systems that don't just crunch numbers, but communicate them beautifully.</p>
+        <div class="about-tags">
+          <span class="tag">Python</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Power BI</span>
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">Excel</span>
+          <span class="tag">Tableau</span>
+          <span class="tag">Pandas</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills">
+  <div class="skills-inner">
+    <div class="section-label reveal">Expertise</div>
+    <h2 class="section-title reveal">Skills &amp; Technologies</h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal reveal-delay-1">
+        <div class="skill-icon">⌨️</div>
+        <h3>Programming</h3>
+        <p style="color:var(--text-muted);font-size:0.88rem;line-height:1.6;">Building logic, automating workflows, and writing clean maintainable code.</p>
+        <div class="skill-items">
+          <span class="skill-pill">Python</span>
+          <span class="skill-pill">JavaScript</span>
+          <span class="skill-pill">SQL</span>
+          <span class="skill-pill">TypeScript</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-2">
+        <div class="skill-icon">📊</div>
+        <h3>Data Analysis</h3>
+        <p style="color:var(--text-muted);font-size:0.88rem;line-height:1.6;">Mining, cleaning, and deriving insights from complex datasets.</p>
+        <div class="skill-items">
+          <span class="skill-pill">Pandas</span>
+          <span class="skill-pill">NumPy</span>
+          <span class="skill-pill">Excel</span>
+          <span class="skill-pill">Jupyter</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-3">
+        <div class="skill-icon">📈</div>
+        <h3>Visualization</h3>
+        <p style="color:var(--text-muted);font-size:0.88rem;line-height:1.6;">Creating dashboards and charts that communicate clearly and beautifully.</p>
+        <div class="skill-items">
+          <span class="skill-pill">Power BI</span>
+          <span class="skill-pill">Tableau</span>
+          <span class="skill-pill">Matplotlib</span>
+          <span class="skill-pill">Seaborn</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-4">
+        <div class="skill-icon">🌐</div>
+        <h3>Web Development</h3>
+        <p style="color:var(--text-muted);font-size:0.88rem;line-height:1.6;">Full-stack apps with modern frameworks and polished interfaces.</p>
+        <div class="skill-items">
+          <span class="skill-pill">React</span>
+          <span class="skill-pill">Node.js</span>
+          <span class="skill-pill">HTML/CSS</span>
+          <span class="skill-pill">REST APIs</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+  <div class="projects-inner">
+    <div class="section-label reveal">Work</div>
+    <h2 class="section-title reveal">Featured Projects</h2>
+
+    <div class="projects-grid">
+
+      <!-- PROJECT 1 -->
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-header">
+          <span class="project-number">01</span>
+          <div class="project-badges">
+            <span class="badge badge-blue">AI</span>
+            <span class="badge badge-gold">IoT</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <h3>KARM – AI-Integrated Humanoid Robot</h3>
+
+          <p>
+            Designed and developed a humanoid robotic system for elderly
+            assistance with integrated mechanical design, electronics
+            architecture and hardware components.
+          </p>
+
+          <ul class="project-points">
+            <li>Embedded control system with IoT communication.</li>
+            <li>Health-monitoring sensors integration.</li>
+            <li>NLP interaction and vision perception using ESP32 and Raspberry Pi.</li>
+          </ul>
+        </div>
+
+        <div class="project-footer">
+          <a href="#" class="proj-btn proj-btn-outline">Details</a>
+        </div>
+      </div>
+
+
+      <!-- PROJECT 2 -->
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-header">
+          <span class="project-number">02</span>
+          <div class="project-badges">
+            <span class="badge badge-orange">IoT</span>
+            <span class="badge badge-blue">Agriculture</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <h3>TECH-FARMA – Smart Polyhouse System</h3>
+
+          <p>
+            Developed an IoT-based smart polyhouse system to monitor
+            environmental conditions and automate farming operations.
+          </p>
+
+          <ul class="project-points">
+            <li>Real-time monitoring of temperature, humidity and soil moisture.</li>
+            <li>Automated irrigation and climate control using ESP32.</li>
+            <li>Web dashboard for remote monitoring and data-driven decisions.</li>
+          </ul>
+        </div>
+
+        <div class="project-footer">
+          <a href="#" class="proj-btn proj-btn-outline">Details</a>
+        </div>
+      </div>
+
+
+      <!-- PROJECT 3 -->
+      <div class="project-card reveal reveal-delay-3">
+        <div class="project-header">
+          <span class="project-number">03</span>
+          <div class="project-badges">
+            <span class="badge badge-blue">Solar</span>
+            <span class="badge badge-gold">Smart Farming</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <h3>PRAKRITI – Solar Smart Agriculture</h3>
+
+          <p>
+            Developed a solar-powered IoT smart agriculture system
+            designed for farming in hilly regions with limited electricity.
+          </p>
+
+          <ul class="project-points">
+            <li>Automated irrigation using soil and climate sensors.</li>
+            <li>Real-time monitoring of temperature and humidity.</li>
+            <li>Improved crop productivity and water efficiency.</li>
+          </ul>
+        </div>
+
+        <div class="project-footer">
+          <a href="#" class="proj-btn proj-btn-outline">Details</a>
+        </div>
+      </div>
+
+
+      <!-- ADDITIONAL PROJECTS -->
+      <div class="project-card reveal reveal-delay-4">
+        <div class="project-header">
+          <span class="project-number">04</span>
+          <div class="project-badges">
+            <span class="badge badge-blue">AI</span>
+            <span class="badge badge-orange">Data</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <h3>Additional Projects</h3>
+
+          <ul class="project-points">
+            <li>Bhraman – AQI & Pollution Screening System</li>
+            <li>Sankalp – Mental Health Detection System</li>
+            <li>Chatbots using Flask & PostgreSQL</li>
+            <li>AayurSaar – Herbal Hair Oil Startup Concept</li>
+          </ul>
+        </div>
+
+        <div class="project-footer">
+          <a href="#" class="proj-btn proj-btn-outline">More</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="contact-inner">
+    <div class="section-label reveal" style="justify-content:center">Contact</div>
+    <h2 class="section-title reveal" style="text-align:center">Let's build something<br>together</h2>
+    <p class="reveal">Whether you have an opportunity, a project idea, or just want to connect — I'm always open to a good conversation.</p>
+
+    <div class="contact-grid reveal">
+      <a href="anshuke716@gmail.com" class="contact-card">
+        <div class="contact-icon">✉️</div>
+        <strong>Email</strong>
+        <span>Say Hello</span>
+      </a>
+      <a href="https://www.linkedin.com/in/anshuke09?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="contact-card">
+        <div class="contact-icon">💼</div>
+        <strong>LinkedIn</strong>
+        <span>Connect</span>
+      </a>
+      <a href="https://github.com/yourgithub" target="_blank" class="contact-card">
+        <div class="contact-icon">🐙</div>
+        <strong>GitHub</strong>
+        <span>See Code</span>
+      </a>
+    </div>
+
+    <div class="social-strip reveal">
+      <a href="https://instagram.com/yourusername" target="_blank" class="social-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        Instagram
+      </a>
+      <a href="https://twitter.com/yourusername" target="_blank" class="social-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        Twitter / X
+      </a>
+      <a href="https://github.com/yourgithub" target="_blank" class="social-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Ansh Uke &nbsp;·&nbsp; Data Analyst & Web Developer</p>
+  <span class="footer-mark">Built with precision ✦</span>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
